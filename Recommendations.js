@@ -1,0 +1,2 @@
+import React from 'react';
+export default function Recommendations() { return <div className="container mx-auto px-4 py-16"><h2 className="text-3xl font-bold text-center mb-12">Recommended for You</h2><p className="text-center">AI recommendations will be displayed here.</p></div>; }
